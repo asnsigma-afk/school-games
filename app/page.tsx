@@ -1,3 +1,5 @@
+import ConnectedLines from "@/components/connected-lines";
+
 export default function Home() {
-  return null;
+  return <ConnectedLines />;
 }
