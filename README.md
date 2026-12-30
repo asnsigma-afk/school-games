@@ -65,7 +65,7 @@ database and set these environment variables in Vercel:
 - `UPSTASH_REDIS_REST_TOKEN`
 
 Without them, single player works on Vercel, and multiplayer works
-while one server handles both rooms.
+while one server handles both players.
 
 ## Credits
 
